@@ -2025,7 +2025,13 @@ InjectionStart:
   description: |
     Time of start of injection with respect to `"TimeZero"`, in seconds.
     This corresponds to [DICOM Tag (0018,1072)](https://www.dicomlookup.com/dicomtags/(0018,1072))
-    `Contrast/Bolus Start Time` converted to seconds relative to `"TimeZero"`.
+    `Radiopharmaceutical Start Time`
+    (or [DICOM Tag (0018,1078)](https://www.dicomlookup.com/dicomtags/(0018,1078))
+    `Radiopharmaceutical Start DateTime`) converted to seconds relative to `"TimeZero"`.
+    The value is negative when the injection precedes `"TimeZero"`,
+    for example when `"TimeZero"` is the scan start of a static acquisition.
+    A value of 0 asserts that the injection started at `"TimeZero"`;
+    it SHOULD NOT be used as a placeholder when the injection time is unknown.
   type: number
   unit: s
 InstitutionAddress:
