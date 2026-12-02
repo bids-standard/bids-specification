@@ -534,8 +534,7 @@ and can be used as helpful guidance when curating new datasets.
 ### Tabular files
 
 Tabular data MUST be saved as plain-text, tab-delimited values (TSV) files
-(with [extension `.tsv`](glossary.md#tsv-extensions)),
-that is, [CSV files](https://en.wikipedia.org/wiki/Comma-separated_values) where commas are replaced by tab characters.
+(with [extension `.tsv`](glossary.md#tsv-extensions)).
 Tabs MUST be true tab characters and MUST NOT be a series of space characters.
 Tabular data such as continuous physiology recordings typically containing
 large numbers of rows MAY be saved as
@@ -561,8 +560,9 @@ first letter in lower case (for example, `variable_name`, not `Variable_name`).
 Column names defined in the header MUST be separated with tabs as for the data contents.
 Furthermore, column names MUST NOT be blank (that is, an empty string) and MUST NOT
 be duplicated within a single TSV file.
+Column names and values MUST NOT contain tabs or newline characters.
+Double quotes are treated as literal characters in column names and values.
 Missing and non-applicable values MUST be coded as `n/a`.
-String values containing tabs MUST be escaped using double quotes.
 Numerical values MUST employ the dot (`.`) as decimal separator and MAY be specified
 in scientific notation, using `e` or `E` to separate the significand from the
 exponent.
