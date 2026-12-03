@@ -20,7 +20,7 @@ The Microelectrode Electrophysiology modality encompasses recordings made with m
 distinguishing it from related BIDS modalities (EEG, MEG, iEEG) that use larger electrodes.
 This modality is primarily used in animal research.
 
-Within this modality, BIDS defines two datatypes based on fundamentally different recording techniques (see [Issue #1800](https://github.com/bids-standard/bids-specification/issues/1800)):
+Within this modality, BIDS defines two datatypes based on fundamentally different recording techniques:
 
 -   **`ecephys`** (Extracellular Electrophysiology): Electrodes remain in the extracellular space without
     specifically targeting the membrane of neurons, measuring field potentials (μV) from nearby neurons.
