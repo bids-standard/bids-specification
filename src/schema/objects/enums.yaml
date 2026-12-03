@@ -1703,7 +1703,7 @@ PaxinosMacaque:
   description: |
     The Paxinos rhesus macaque brain atlas, a stereotaxic coordinate system for the macaque brain.
     Provides standardized coordinates based on stereotaxic landmarks for targeting brain structures.
-    Reference: Paxinos G, Huang XF, Petrides M, Evrard, H.
+    Reference: Paxinos G, Huang XF, Petrides M, Evrard H.
     The Rhesus Monkey Brain in Stereotaxic Coordinates. Academic Press.
     Multiple editions available; users should specify the edition used in `MicroephysCoordinateSystemDescription`.
 MarmosetBrainAtlas:
