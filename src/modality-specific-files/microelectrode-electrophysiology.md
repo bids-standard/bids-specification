@@ -687,16 +687,12 @@ They are described in the following subsections, and made explicit through some 
 The `*_scans.tsv` should be used to provide information about multiple parts of an acquisition
 session (for example, recording start times in case the recording was paused and restarted)
 when the data from each of these different recordings is stored in separate files.
-Each data file should have a name that contains a `_task-XX` and/or `_run-XX` suffix, and
-should be described by one row in the `*_scans.tsv` file. See also the BIDS Scans
-specification.
-Relative paths to files should be used under a compulsory "filename" header.
-If acquisition time is included, it should be with the `acq_time` header. Datetime should
-be expressed in the RFC3339 "date-time" format, for example `2009-06-15T13:45:30` (year, month, day, hour (24h), minute, second). Time zone is always assumed as local time.
-The run and task keywords and the corresponding `*_scans.tsv` file are OPTIONAL and can be
-ignored if the dataset consists of only one continuous recording and a single or no task.
-
-Optional: Yes
+Each data file should have a name that contains a `task-<label>` and/or `run-<index>` entity, and
+should be described by one row in the `*_scans.tsv` file.
+The `filename` and `acq_time` columns are described in
+[Scans file](../modality-agnostic-files/data-summary-files.md#scans-file).
+The `task` and `run` entities and the corresponding `*_scans.tsv` file are OPTIONAL and can be
+omitted if the dataset consists of only one continuous recording and a single or no task.
 
 Example of a `*_scans.tsv`:
 
@@ -708,8 +704,8 @@ ecephys/sub-P001_task-push_run-01_ecephys.nix	2018-07-15T14:24:00
 ecephys/sub-P001_task-push_run-02_ecephys.nix	2018-07-15T15:24:00
 ```
 
-It is recommended to accompany the  `*_scans.tsv` file with a corresponding `*_scans.json`
-sidecar file, as described in the [BIDS specifications](https://bids-specification.readthedocs.io/en/stable/03-modality-agnostic-files.html#scans-file).
+It is recommended to accompany the `*_scans.tsv` file with a corresponding `*_scans.json`
+sidecar file, as described in [Scans file](../modality-agnostic-files/data-summary-files.md#scans-file).
 
 ### Multiple recordings in a single data file (`*_events.tsv`)
 
