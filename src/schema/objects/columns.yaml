@@ -285,8 +285,8 @@ electrode_count:
   name: electrode_count
   display_name: Electrode count
   description: |
-    Number of miscellaneous analog electrodes for auxiliary signals (for example, `2`).
-  type: number
+    Number of electrodes on the probe (for example, `384`).
+  type: integer
 electrode_shape:
   name: electrode_shape
   display_name: Electrode shape
