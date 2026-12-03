@@ -1639,12 +1639,10 @@ WaxholmSpace:
   display_name: Waxholm Space
   description: |
     A standardized 3D coordinate system for the mouse brain (RRID:SCR_001592) based on
-    high-resolution imaging data. Part of the Waxholm Space atlas of the Sprague Dawley
-    rat brain. For more information, see
-    [https://www.nitrc.org/projects/whs-sd-atlas](https://www.nitrc.org/projects/whs-sd-atlas).
-    Reference: Hawrylycz M, Baldock RA, Burger A, Hashikawa T, Johnson GA, Martone M, Ng L,
-    Lau C, Larson SD, Nissanov J, Puelles L, Ruffins S, Verbeek F, Zaslavsky I, Boline J.
-    Digital atlasing and standardization in the mouse brain. PLoS Comput Biol. 2011 Feb 3;7(2):e1001065.
+    high-resolution imaging data.
+    Reference: Johnson GA, Badea A, Brandenburg J, Cofer G, Fubara B, Liu S, Nissanov J.
+    Waxholm space: an image-based reference for coordinating mouse brain research.
+    Neuroimage. 2010 Nov 1;53(2):365-72.
     [doi:10.1016/j.neuroimage.2010.06.067](https://doi.org/10.1016/j.neuroimage.2010.06.067).
 WistarRatAtlas:
   value: WistarRatAtlas

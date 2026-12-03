@@ -585,7 +585,7 @@ For example:
 -   `*_space-Stereotaxic` (electrodes are localized in stereotaxic coordinate system with bregma origin)
 -   `*_space-individual` (electrodes are localized in subject-specific anatomical coordinate system)
 -   `*_space-AllenCCFv3` (electrodes are mapped to Allen Common Coordinate Framework v3)
--   `*_space-WaxholmSpace` (electrodes are mapped to Waxholm Space rat brain atlas coordinates)
+-   `*_space-WaxholmSpace` (electrodes are mapped to Waxholm Space mouse brain coordinates)
 -   `*_space-WistarRatAtlas` (electrodes are mapped to Wistar Rat Atlas coordinates)
 
 When referring to the `*_electrodes.tsv` file in a certain *space* as defined
