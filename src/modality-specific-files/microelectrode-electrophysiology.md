@@ -256,13 +256,13 @@ For example: `/acquisition/ElectricalSeries1,/acquisition/ElectricalSeries2` or
 **Extracellular electrophysiology example:**
 
 ```tsv
-name	electrode_name	reference	type	units	sampling_frequency	gain	status	status_description
-ch001	e001	ref01	LFP	uV	1000	500	good	n/a
-ch002	e002	ref01	LFP	uV	1000	500	good	n/a
-ch003	e003	ref01	HP	uV	30000	500	good	n/a
-ch004	e004	ref01	HP	uV	30000	500	bad	high_noise
-ch005	e005	ref02	LFP	uV	1000	500	good	n/a
-ch006	n/a	n/a	SYNC	V	30000	1	good	n/a
+name	electrode_name	type	units	sampling_frequency	reference	gain	status	status_description
+ch001	e001	LFP	uV	1000	ref01	500	good	n/a
+ch002	e002	LFP	uV	1000	ref01	500	good	n/a
+ch003	e003	HP	uV	30000	ref01	500	good	n/a
+ch004	e004	HP	uV	30000	ref01	500	bad	high_noise
+ch005	e005	LFP	uV	1000	ref02	500	good	n/a
+ch006	n/a	SYNC	V	30000	n/a	1	good	n/a
 ```
 
 **Intracellular electrophysiology example:**
