@@ -342,7 +342,7 @@ To specify electrode positions in surgical space, individual anatomical space, o
 
 Anatomical location is described at two levels of detail.
 The `anatomical_location` column of `*_probes.tsv` names the structure in which the probe as a whole
-is placed, which for a probe spanning several structures MUST be a structure containing all of them,
+is placed, which for a probe spanning several structures SHOULD be a structure containing all of them,
 and may be as coarse as `brain` or a single hemisphere.
 The `anatomical_location` column of `*_electrodes.tsv` names the structure in which an individual
 recording site is located, and is where a per-contact localization belongs.
