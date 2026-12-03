@@ -84,23 +84,13 @@ to date of birth.
 }
 ```
 
-It is RECOMMENDED to use the `age` column to record participant age.
-This reduces data duplication across tabular data files. The `Units` of `age`
-do not have to be years so long as the units of the age
-are written in `participants.json`.
-Consider participant privacy or study objectives when selecting
-the `Units` of `age` or the accuracy of `age` data.
-
-There are two methods to record `age` in longitudinal or multi-session data sets.
-Choose what makes the most sense for your dataset's expected users.
-The first method is to aggregate into a single file in the phenotypic and assessment data
-directory using the `"IndexColumns"` field in the sidecar JSON.
-Read the [tabular phenotypic data guidelines appendix](../appendices/phenotype.md)
-or the [phenotypic and assessment data section](phenotypic-and-assessment-data.md)
-for an explanation of how to use `"IndexColumns"`
-to aggregate longitudinal or multi-session tabular phenotypic data.
-The second method is to segregate `age` into participant's session files.
-Read the [sessions file section](#sessions-file) below for further explanation.
+For multi-session datasets, the `age` column indicates the age of the participant
+at the time of the first session.
+In order to record age per-session, use the [sessions file](#sessions-file), or else include a
+`phenotype/tool-demographics_phenotype.tsv` file with an `age` column.
+See [Phenotypic and assessment data](phenotypic-and-assessment-data.md)
+for details on aggregating per-session measurements for multiple participants
+into a single file.
 
 ## Samples file
 
@@ -222,18 +212,14 @@ meg/sub-control01_task-rest_split-02_meg.nii.gz	1877-06-15T12:15:27
 
 Template:
 
-<!-- This block generates a file tree.
-A guide for using macros can be found at
+<!--
+This block generates a filename templates.
+The inputs for this macro can be found in the directory
+  src/schema/rules/files/raw
+and a guide for using macros can be found at
  https://github.com/bids-standard/bids-specification/blob/master/macros_doc.md
 -->
-{{ MACROS___make_filetree_example(
-   {
-   "sub-<label>": {
-      "sub-<label>_sessions.tsv": "",
-      "[sub-<label>_sessions.json]": "",
-      }
-   }
-) }}
+{{ MACROS___make_filename_template("raw", suffixes=["sessions"]) }}
 
 Optional: Yes
 
@@ -277,15 +263,15 @@ and a guide for using macros can be found at
         "Description": "Acquisition time of the session"
     },
     "systolic_blood_pressure": {
-        "Description": "Systolic blood pressure measured at the beginning of the session in mmHg"
+        "Description": "Systolic blood pressure measured at the beginning of the session",
+        "Units": "mmHg"
     }
 }
 ```
 
-Read the [tabular phenotypic data guidelines appendix](../appendices/phenotype.md)
-or the [phenotypic and assessment data section](phenotypic-and-assessment-data.md)
-for an explanation of how to use `"IndexColumns"`
-to aggregate longitudinal or multi-session tabular phenotypic data.
+See [Phenotypic and assessment data](phenotypic-and-assessment-data.md)
+for details on aggregating per-session measurements for multiple participants
+into a single file.
 
 ### Additional validation
 

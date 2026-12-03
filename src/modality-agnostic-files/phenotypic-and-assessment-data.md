@@ -2,10 +2,21 @@
 
 Template:
 
+<!--
+This block generates a filename templates.
+The inputs for this macro can be found in the directory
+  src/schema/rules/files/raw
+and a guide for using macros can be found at
+ https://github.com/bids-standard/bids-specification/blob/master/macros_doc.md
+-->
+{{ MACROS___make_filename_template("raw", suffixes=["phenotype"]) }}
+
+Legacy template:
+
 ```Text
 phenotype/
-    [tool-]<MeasurementToolName>[_phenotype].tsv
-    [tool-]<MeasurementToolName>[_phenotype].json
+    <measurement_tool_name>.tsv
+    <measurement_tool_name>.json
 ```
 
 Optional: Yes
@@ -18,7 +29,7 @@ Each of the measurement tool files MUST be kept in a `/phenotype` directory plac
 at the root of the BIDS dataset and MUST end with the `.tsv` extension.
 Filenames SHOULD be chosen to reflect the contents of the file.
 For example, the "Adult ADHD Clinical Diagnostic Scale" could be saved in a file
-called `/phenotype/acds_adult.tsv`.
+called `/phenotype/tool-AdultACDS_phenotype.tsv`.
 
 The files can include an arbitrary set of columns, but one of them MUST be
 `participant_id` and the entries of that column MUST correspond to the subjects
