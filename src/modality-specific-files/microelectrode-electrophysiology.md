@@ -448,7 +448,7 @@ This file contains the probe ID, the type of recording (acute/chronic), and the 
 
 ```tsv
 probe_name	type	AP	ML	DV	AP_angle	ML_angle	rotation_angle	hemisphere	manufacturer	device_serial_number	electrode_count	width	height	depth	coordinate_reference_point	anatomical_reference_point	anatomical_location	material
-probe01	silicon-probe	-2.5	-1.5	4.0	15	0	0	L	IMEC	NP1100-2205	384	70	20	10	tip	Bregma	isocortex	silicon
+probe01	silicon-probe	-2.5	-1.5	4.0	15	0	0	L	IMEC	NP1100-2205	384	0.07	0.02	10	tip	Bregma	isocortex	silicon
 probe02	tetrode	-1.2	2.1	3.5	0	10	45	R	Neuralynx	TT-12345	4	n/a	n/a	n/a	tip	Bregma	CA1	tungsten
 ```
 
