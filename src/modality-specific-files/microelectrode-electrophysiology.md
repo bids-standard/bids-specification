@@ -171,9 +171,9 @@ If the OPTIONAL [` task-<label>`](../appendices/entities.md#task) is used, the f
       "Roll-off": "6dB/Octave"
     }
   },
-  "PharmaceuticalName": ["anesthetic1", "anesthetic2"],
-  "PharmaceuticalDoseAmount": [1.5, 10],
-  "PharmaceuticalDoseUnits": ["percent", "mg/kg"],
+  "PharmaceuticalName": "isoflurane",
+  "PharmaceuticalDoseAmount": 1.5,
+  "PharmaceuticalDoseUnits": "percent",
   "BodyPart": "BRAIN",
   "BodyPartDetails": "Motor Cortex",
   "SampleEnvironment": "in vivo",
@@ -822,9 +822,9 @@ Example `sub-A_ses-20220101_task-nosepoke_ecephys.json`:
   },
   "SoftwareFilters": "n/a",
   "RecordingType": "continuous",
-  "PharmaceuticalName": ["ketamine", "xylazine"],
-  "PharmaceuticalDoseAmount": [10, 1],
-  "PharmaceuticalDoseUnits": ["mg/kg", "mg/kg"],
+  "PharmaceuticalName": "ketamine",
+  "PharmaceuticalDoseAmount": 10,
+  "PharmaceuticalDoseUnits": "mg/kg",
   "BodyPart": "BRAIN",
   "SampleEnvironment": "in vivo"
 }
@@ -847,9 +847,9 @@ Example `sub-A_ses-20220101_task-reachtograsp_ecephys.json`:
   },
   "SoftwareFilters": "n/a",
   "RecordingType": "continuous",
-  "PharmaceuticalName": ["ketamine", "xylazine"],
-  "PharmaceuticalDoseAmount": [10, 1],
-  "PharmaceuticalDoseUnits": ["mg/kg", "mg/kg"],
+  "PharmaceuticalName": "ketamine",
+  "PharmaceuticalDoseAmount": 10,
+  "PharmaceuticalDoseUnits": "mg/kg",
   "BodyPart": "BRAIN",
   "SampleEnvironment": "in vivo"
 }
@@ -872,9 +872,9 @@ Example `sub-A_ses-20220101_task-rest_ecephys.json`:
   },
   "SoftwareFilters": "n/a",
   "RecordingType": "continuous",
-  "PharmaceuticalName": ["ketamine", "xylazine"],
-  "PharmaceuticalDoseAmount": [10, 1],
-  "PharmaceuticalDoseUnits": ["mg/kg", "mg/kg"],
+  "PharmaceuticalName": "ketamine",
+  "PharmaceuticalDoseAmount": 10,
+  "PharmaceuticalDoseUnits": "mg/kg",
   "BodyPart": "BRAIN",
   "SampleEnvironment": "in vivo"
 }
