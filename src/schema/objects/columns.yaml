@@ -162,7 +162,7 @@ coordinate_reference_point:
   display_name: Coordinate reference point
   description: |
     Point of the probe that is described by the probe coordinates and
-    on which the yaw, pitch, and roll rotations are applied.
+    on which the `AP_angle`, `ML_angle`, and `rotation_angle` rotations are applied.
   type: string
 anatomical_reference_point:
   name: anatomical_reference_point
