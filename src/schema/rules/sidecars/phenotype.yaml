@@ -8,7 +8,7 @@ Phenotype:
     MeasurementToolMetadata:
       level: optional
       level_addendum: |
-          required if `dataset_description.json:AdditionalValidation` includes `"Phenotype"` 
+          required if `dataset_description.json:AdditionalValidation` includes `"Phenotype"`
     Derivative: optional
 
 PhenotypeMeasurementTool:
