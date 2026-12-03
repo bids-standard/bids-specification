@@ -621,10 +621,12 @@ A guide for using macros can be found at
 {{ MACROS___make_filetree_example(
    {
    "sub-01": {
-      "sub-01_electrodes.tsv": "",
-      "sub-01_space-Stereotaxic_electrodes.tsv": "",
-      "sub-01_space-Stereotaxic_coordsystem.json": "",
-      "...": "",
+      "ecephys": {
+         "sub-01_electrodes.tsv": "",
+         "sub-01_space-Stereotaxic_electrodes.tsv": "",
+         "sub-01_space-Stereotaxic_coordsystem.json": "",
+         "...": "",
+         },
       },
    }
 ) }}
