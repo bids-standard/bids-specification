@@ -413,15 +413,15 @@ each with its own `ReferenceAtlas` and `LocalizationMethod`.
 **Extracellular electrophysiology example (probe-relative coordinates):**
 
 ```tsv
-name	probe_name	x	y	z	hemisphere	impedance	shank_id	size	material	anatomical_location	localization_method
-e001	probe01	0	0	0	L	1.2	0	15	iridium-oxide	MOp	histology
-e002	probe01	0	0	25	L	1.1	0	15	iridium-oxide	MOp	histology
-e003	probe01	0	0	50	L	1.3	0	15	iridium-oxide	MOp	histology
-e004	probe01	0	0	75	L	1.4	0	15	iridium-oxide	MOp	histology
-e005	probe02	0	0	0	R	2.1	n/a	12	tungsten	CA1	histology
-e006	probe02	0	0	15	R	2.3	n/a	12	tungsten	CA1	histology
-e007	probe02	0	0	30	R	1.9	n/a	12	tungsten	CA1	histology
-e008	probe02	0	0	45	R	2.0	n/a	12	tungsten	CA1	histology
+name	probe_name	x	y	z	hemisphere	impedance	shank_id	size	material	anatomical_location
+e001	probe01	0	0	0	L	1.2	0	15	iridium-oxide	MOp
+e002	probe01	0	0	25	L	1.1	0	15	iridium-oxide	MOp
+e003	probe01	0	0	50	L	1.3	0	15	iridium-oxide	MOp
+e004	probe01	0	0	75	L	1.4	0	15	iridium-oxide	MOp
+e005	probe02	0	0	0	R	2.1	n/a	12	tungsten	CA1
+e006	probe02	0	0	15	R	2.3	n/a	12	tungsten	CA1
+e007	probe02	0	0	30	R	1.9	n/a	12	tungsten	CA1
+e008	probe02	0	0	45	R	2.0	n/a	12	tungsten	CA1
 ```
 
 **Intracellular electrophysiology example:**
