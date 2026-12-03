@@ -448,17 +448,17 @@ This file contains the probe ID, the type of recording (acute/chronic), and the 
 
 ```tsv
 probe_name	type	AP	ML	DV	AP_angle	ML_angle	rotation_angle	hemisphere	manufacturer	device_serial_number	electrode_count	width	height	depth	coordinate_reference_point	anatomical_reference_point	anatomical_location	material
-probe01	silicon-probe	-2.5	1.5	-4.0	15	0	0	L	IMEC	NP1100-2205	384	70	20	10	tip	Bregma	isocortex	silicon
-probe02	tetrode	-1.2	-2.1	-3.5	0	10	45	R	Neuralynx	TT-12345	4	n/a	n/a	n/a	tip	Bregma	CA1	tungsten
+probe01	silicon-probe	-2.5	-1.5	4.0	15	0	0	L	IMEC	NP1100-2205	384	70	20	10	tip	Bregma	isocortex	silicon
+probe02	tetrode	-1.2	2.1	3.5	0	10	45	R	Neuralynx	TT-12345	4	n/a	n/a	n/a	tip	Bregma	CA1	tungsten
 ```
 
 **Intracellular electrophysiology example:**
 
 ```tsv
 probe_name	type	AP	ML	DV	AP_angle	ML_angle	rotation_angle	hemisphere	manufacturer	electrode_count	coordinate_reference_point	anatomical_reference_point	anatomical_location
-pipette01	patch-pipette	-1.8	0.5	-2.2	30	0	0	L	Sutter	1	tip	Bregma	VISp2/3
-pipette02	patch-pipette	-1.8	-0.5	-2.2	30	0	0	R	Sutter	1	tip	Bregma	VISp2/3
-pipette03	sharp-electrode	-3.2	1.2	-3.8	20	5	0	L	WPI	1	tip	Bregma	PL5
+pipette01	patch-pipette	-1.8	-0.5	2.2	30	0	0	L	Sutter	1	tip	Bregma	VISp2/3
+pipette02	patch-pipette	-1.8	0.5	2.2	30	0	0	R	Sutter	1	tip	Bregma	VISp2/3
+pipette03	sharp-electrode	-3.2	-1.2	3.8	20	5	0	L	WPI	1	tip	Bregma	PL5
 ```
 
 For details on the surgical coordinate system used to describe probe placement during surgery (AP, ML, DV, angles, and
