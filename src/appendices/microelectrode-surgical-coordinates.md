@@ -53,7 +53,7 @@ Proper understanding and application of these angles is critical for accurate pr
 <img src="../modality-specific-files/images/rotation_angle.png" alt="Rotation angle diagram" style="max-width: 600px;">
 
 -   0° when probe features align with the coronal plane
--   Range: -180° to +180° (or 0° to 360°)
+-   Range: -180° to +180°
 -   Positive rotation is clockwise when viewed from above
 
 !!! note "Source Attribution"
