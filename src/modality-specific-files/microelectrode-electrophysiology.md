@@ -10,7 +10,7 @@ in neuroscience and its associated metadata.
 
 !!! example "Example datasets"
 
-    Several [example microelectrode electrophysiology datasets](https://bids-standard.github.io/bids-examples/#microephys)
+    Several [example microelectrode electrophysiology datasets](https://bids.neuroimaging.io/datasets/examples.html#microephys)
     have been formatted using this specification
     and can be used for practical guidance when curating a new dataset.
 
