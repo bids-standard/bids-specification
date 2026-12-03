@@ -496,7 +496,7 @@ manufacturer__probes:
   name: manufacturer
   display_name: Manufacturer
   description: |
-    Manufacturer of the probes system  (for example, `openephys`, `alphaomega`, `blackrock`).
+    Manufacturer of the probes system (for example, `openephys`, `alphaomega`, `blackrock`).
   type: string
 mapping:
   name: mapping
