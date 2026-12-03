@@ -50,10 +50,13 @@ Template:
 where [`suffix`](../glossary.md#suffix-common_principles) is any valid BIDS suffix
 such as `T1w` or `PET`; and
 [`extension`](../glossary.md#extension-common_principles) is a valid BIDS extension
-such as `nii[.gz]`, `dscalar.nii[.gz]`, `dlabel.nii[.gz]`, `label.gii`, `tsv`, or `json`.
+such as `nii[.gz]`, `dscalar.nii[.gz]`, `dlabel.nii[.gz]`, `label.gii`, `func.gii`, `tsv`, or `json`.
 Templates and atlases do not establish new suffixes or extensions,
 but any valid BIDS/BIDS Derivatives filename is permitted in a template directory,
 substituting `tpl` for `sub` and `cohort` for `ses`.
+
+See [GIFTI surface data format](introduction.md#gifti-surface-data-format)
+for the use of `.func.gii` in continuous surface maps, such as PET values.
 
 The [`<datatype>/` directory](../glossary.md#data_type-common_principles) MAY be omitted in the case
 only one data type (such as `anat/`) is stored under the `tpl-<label>/` directory.
