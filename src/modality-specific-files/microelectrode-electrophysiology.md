@@ -955,8 +955,7 @@ Example `sub-20220101A_sample-cell001_task-IVcurve_run-1_icephys.json`:
   "BodyPart": "BRAIN",
   "SampleEnvironment": "ex vivo",
   "SliceThickness": 300,
-  "SliceThicknessUnits": "um",
-  "TissueOrigin": "Visual Cortex",
+  "BodyPartDetails": "Visual Cortex",
   "CellType": "pyramidal"
 }
 ```
@@ -976,8 +975,7 @@ Example `sub-20220101A_sample-cell001_task-synaptic_icephys.json`:
   "BodyPart": "BRAIN",
   "SampleEnvironment": "ex vivo",
   "SliceThickness": 300,
-  "SliceThicknessUnits": "um",
-  "TissueOrigin": "Visual Cortex",
+  "BodyPartDetails": "Visual Cortex",
   "CellType": "pyramidal"
 }
 ```
@@ -997,8 +995,7 @@ Example `sub-20220101B_sample-cell002_task-IVcurve_icephys.json`:
   "BodyPart": "BRAIN",
   "SampleEnvironment": "ex vivo",
   "SliceThickness": 350,
-  "SliceThicknessUnits": "um",
-  "TissueOrigin": "Hippocampus",
+  "BodyPartDetails": "Hippocampus",
   "CellType": "interneuron"
 }
 ```
