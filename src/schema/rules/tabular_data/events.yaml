@@ -14,6 +14,11 @@ Events:
       description_addendum: |
         Note that this column only applies to data types where
         channels are specified, such as EEG, iEEG, MEG, NIRS or microephys.
+    stream_identifier:
+      level: optional
+      description_addendum: |
+        Note that this column only applies to microelectrode electrophysiology data,
+        where it identifies the recording within the data file that a row describes.
   additional_columns: allowed
   initial_columns:
     - onset
