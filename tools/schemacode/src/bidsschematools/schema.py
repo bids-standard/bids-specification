@@ -158,7 +158,7 @@ def dereference(namespace: Namespace, inplace: bool = True) -> Namespace:
     return namespace
 
 
-def flatten_enums(namespace: Namespace, inplace=True) -> Namespace:
+def flatten_enums(namespace: Namespace, inplace: bool = True) -> Namespace:
     """Replace enum collections with a single enum, merging enums contents.
 
     The function helps reducing the complexity of the schema by assuming
@@ -264,13 +264,13 @@ def load_schema(schema_path: lt.Traversable | str | None = None) -> Namespace:
     return schema
 
 
-def export_schema(schema):
+def export_schema(schema: Namespace) -> str:
     """Export the schema to JSON format.
 
     Parameters
     ----------
-    schema : dict
-        The schema object, in dictionary form.
+    schema : Namespace
+        The schema object to export.
 
     Returns
     -------
@@ -332,7 +332,7 @@ def filter_schema(schema, **kwargs):
     return new_schema
 
 
-def validate_schema(schema: Namespace):
+def validate_schema(schema: Namespace) -> None:
     """Validate a schema against the BIDS metaschema."""
 
     try:
