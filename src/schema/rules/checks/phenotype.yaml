@@ -15,7 +15,7 @@ PhenotypeSubjectsMissing:
   checks:
     # A∩B == A iff A⊆B
     - |
-      length(intersects(unique(columns.participant_id), dataset.subjects.participant_id))
+      length(intersects(unique(columns.participant_id), dataset.participants_tsv.participant_id))
       == length(unique(columns.participant_id))
 
 PhenotypeDemographicsFileRequiredByTool:
