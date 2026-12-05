@@ -5,16 +5,19 @@ from __future__ import annotations
 import json
 import re
 from collections import ChainMap
-from collections.abc import Iterable, Mapping, MutableMapping
+from collections.abc import Container, Iterable, Mapping, MutableMapping
 from copy import deepcopy
 from functools import cache, lru_cache
 from pathlib import Path
+from typing import TypeVar
 
 from . import _lazytypes as lt
 from . import data, utils
 from .types import Namespace
 
 lgr = utils.get_logger()
+
+SchemaValue = TypeVar("SchemaValue")
 
 
 class BIDSSchemaError(Exception):
@@ -280,26 +283,26 @@ def export_schema(schema: Namespace) -> str:
     return schema.to_json()
 
 
-def filter_schema(schema, **kwargs):
+def filter_schema(schema: SchemaValue, **kwargs: Container[object]) -> SchemaValue:
     """Filter the schema based on a set of keyword arguments.
 
     Parameters
     ----------
-    schema : dict
-        The schema object, which is a dictionary with nested dictionaries and
-        lists stored within it.
+    schema : object
+        A schema value, typically a dictionary with nested dictionaries and
+        lists. Scalar values are returned unchanged.
 
     Other Parameters
     ----------------
-    **kwargs : dict
-        Keyword arguments used to filter the schema.
+    **kwargs : collections.abc.Container
+        Accepted values for each keyword argument used to filter the schema.
         Example kwargs that may be used include: "suffixes", "datatypes",
         "extensions".
 
     Returns
     -------
-    new_schema : dict
-        The filtered version of the schema.
+    new_schema : object
+        The filtered schema value, with the same outer type as the input.
 
     Notes
     -----
