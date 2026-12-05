@@ -223,21 +223,13 @@ and a guide for using macros can be found at
 
 Optional: Yes
 
-In case of multiple sessions there is an option of adding an additional
-sessions file describing each session and variables changing between sessions.
-Column names in sessions files MUST be different from participant key column names in
-the [participants file](#participants-file).
-
-These files MUST start with a `session_id` column
+In case of multiple sessions there is an option of adding additional
+sessions files describing variables changing between sessions.
+In such case one sessions file per participant SHOULD be added.
+These files MUST include a `session_id` column
 and describe each session by one and only one row.
-`sub-<label>/sub-<label>_sessions.tsv` example:
-
-```tsv
-session_id	acq_time	systolic_blood_pressure
-ses-predrug	2009-06-15T13:45:30	120
-ses-postdrug	2009-06-16T13:45:30	100
-ses-followup	2009-06-17T13:45:30	110
-```
+Column names in sessions files MUST be different from
+[`participants.tsv` file](#participants-file) column names.
 
 <!-- This block generates a columns table.
 The definitions of these fields can be found in
@@ -247,7 +239,16 @@ and a guide for using macros can be found at
 -->
 {{ MACROS___make_columns_table("modality_agnostic.Sessions") }}
 
-`sub-<label>/sub-<label>_sessions.json` example:
+`sub-<label>/sub-<label>_sessions.tsv` single sessions TSV file example:
+
+```tsv
+session_id	acq_time	systolic_blood_pressure
+ses-predrug	2009-06-15T13:45:30	120
+ses-postdrug	2009-06-16T13:45:30	100
+ses-followup	2009-06-17T13:45:30	110
+```
+
+`sub-<label>/sub-<label>_sessions.json` single sessions JSON file example:
 
 ```JSON
 {
@@ -272,9 +273,3 @@ and a guide for using macros can be found at
 See [Phenotypic and assessment data](phenotypic-and-assessment-data.md)
 for details on aggregating per-session measurements for multiple participants
 into a single file.
-
-### Additional validation
-
-When the [`AdditionalValidation` key](dataset-description.md#additional-validation)
-contains `"Phenotype"` in the `dataset_description.json`,
-the tabular phenotypic data guidelines become REQUIRED.
