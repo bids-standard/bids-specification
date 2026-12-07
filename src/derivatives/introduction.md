@@ -129,6 +129,9 @@ Because Section 13.2 admits `NIFTI_INTENT_NONE` ("data intent not specified")
 into a functional file, `.func.gii` serves as a catch-all extension for
 floating point data sampled to a surface.
 Its use does not imply that the data in the file relate to functional MRI.
+For example, the PET surface-map rules use `.func.gii` for values sampled
+on a surface, including PET maps in surface atlases. Use `.label.gii` for
+discrete parcel labels and `.shape.gii` for morphometry.
 
 Unless otherwise stated, bare `.gii` extensions SHOULD NOT be used
 for GIFTI files.

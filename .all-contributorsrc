@@ -3790,6 +3790,13 @@
             "name": "Zhi-De Deng"
         },
         {
+            "contributions": [
+                "doc"
+            ],
+            "login": "ZuolinCheng",
+            "name": "Zuolin Cheng"
+        },
+        {
             "avatar_url": "https://avatars.githubusercontent.com/u/39155887?v=4",
             "contributions": [
                 "code"

@@ -128,6 +128,8 @@ funcgii:
     In practice, this extension is used as a catch-all for scalar data sampled
     to a surface, with the exceptions of labels (`.label.gii`) and
     morphometry (`.shape.gii`).
+    For example, it can hold PET values sampled onto a surface, including
+    maps in surface atlases.
 
     This extension may only be used in derivative datasets.
 jpg:

@@ -439,6 +439,7 @@ If you contributed to the BIDS ecosystem and your name is not listed, please add
 | Yuan Wang                                            | 💻                                     |
 | Zachary Michael                                      | 📖                                     |
 | Zhi-De Deng                                          | 📖                                     |
+| Zuolin Cheng                                         | 📖                                     |
 | ezemikulan                                           | 💻                                     |
 | josator2                                             | 💻                                     |
 | monkeyman192                                         | 💻                                     |
