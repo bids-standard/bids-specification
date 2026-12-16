@@ -490,6 +490,17 @@ template:
     [Coordinate Systems Appendix](SPEC_ROOT/appendices/coordinate-systems.md).
   type: string
   format: label
+trace:
+  name: trace
+  display_name: Tractography Method
+  description: |
+    The `trace-<label>` entity identifies the tractography method
+    employed to reconstruct white matter fiber streamlines.
+    The label is not restricted to a controlled vocabulary;
+    it SHOULD be a short, recognizable name for the tractography algorithm
+    (for example, `eudx`, `ifod2` or `tensorprob`).
+  type: string
+  format: label
 tracer:
   name: trc
   display_name: Tracer
@@ -502,16 +513,6 @@ tracer:
     Please note that the `<label>` does not need to match the actual value of the field.
   type: string
   format: label
-track:
-  name: track
-  display_name: Tractography Method
-  description: |
-    The `track-<label>` entity identifies the tractography method
-    employed to reconstruct white matter fiber streamlines.
-  type: string
-  format: label
-  anyOf:
-    - $ref: objects.enums._TrackMethod
 tracksys:
   name: tracksys
   display_name: Tracking System
@@ -535,6 +536,9 @@ tract:
     tractogram (for example, `tract-wholebrain` would correspond to a
     whole-brain tractogram, whereas `tract-ArcuateFasciculus` would
     correspond to a tractogram of the arcuate fasciculus).
+    The label is not restricted to a controlled vocabulary;
+    the atlas or segmentation method that defines it is given
+    by the `TractDefinition` metadata field.
   type: string
   format: label
 volume:
