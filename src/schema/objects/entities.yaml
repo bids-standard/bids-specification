@@ -264,6 +264,18 @@ processing:
     exploited.
   type: string
   format: label
+propagation:
+  name: prop
+  display_name: Streamline Propagation Method
+  description: |
+    The `prop-<label>` entity identifies the tractography algorithm
+    used to reconstruct white matter fiber streamlines,
+    named after its propagation rule.
+    The label is not restricted to a controlled vocabulary;
+    it SHOULD be a short, recognizable name for the algorithm
+    (for example, `eudx`, `ifod2` or `tensorprob`).
+  type: string
+  format: label
 reconstruction:
   name: rec
   display_name: Reconstruction
@@ -488,17 +500,6 @@ template:
     with respect to which group-level and atlas-derived results are provided.
     The `<label>` SHOULD follow the modality-specific conventions listed in the
     [Coordinate Systems Appendix](SPEC_ROOT/appendices/coordinate-systems.md).
-  type: string
-  format: label
-trace:
-  name: trace
-  display_name: Tractography Method
-  description: |
-    The `trace-<label>` entity identifies the tractography method
-    employed to reconstruct white matter fiber streamlines.
-    The label is not restricted to a controlled vocabulary;
-    it SHOULD be a short, recognizable name for the tractography algorithm
-    (for example, `eudx`, `ifod2` or `tensorprob`).
   type: string
   format: label
 tracer:
