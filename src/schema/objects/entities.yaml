@@ -271,11 +271,11 @@ propagation:
     The `prop-<label>` entity identifies the tractography algorithm
     used to reconstruct white matter fiber streamlines,
     named after its propagation rule.
-    The label is not restricted to a controlled vocabulary;
-    it SHOULD be a short, recognizable name for the algorithm
-    (for example, `eudx`, `ifod2` or `tensorprob`).
+    The label uses a controlled vocabulary of tracking method abbreviations.
   type: string
   format: label
+  anyOf:
+    - $ref: objects.enums._PropagationMethod
 reconstruction:
   name: rec
   display_name: Reconstruction
