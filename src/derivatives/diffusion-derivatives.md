@@ -10,13 +10,13 @@ the [TRX file format](https://tee-ar-ex.github.io):
     sub-<label>/
         [ses-<label>/]
             <modality>/
-                <source-entities>[space-<space>]_[tract-<tract name>]_[trace-<tracking method>]_tractogram.trx
-                <source-entities>[space-<space>]_[tract-<tract name>]_[trace-<tracking method>]_tractogram.json
+                <source-entities>[space-<space>]_[tract-<tract name>]_[prop-<tracking method>]_tractogram.trx
+                <source-entities>[space-<space>]_[tract-<tract name>]_[prop-<tracking method>]_tractogram.json
 ```
 
 Where `tract` is the anatomical/structural entity that is being imaged
 (see [Tract labels](#tract-labels)), and
-`trace` identifies the tractography method used to generate the streamlines
+`prop` identifies the tractography method used to generate the streamlines
 (see [Tracking methods](#tracking-methods)).
 
 For the most common case, a tractogram will be generated from some DWI data, so
@@ -29,10 +29,10 @@ For example:
     pyAFQ/
         sub–01/
             dwi/
-                sub-01_space-MNI152NLin2009cAsym_tract-wholebrain_trace-eudx_tractogram.trx
-                sub-01_space-MNI152NLin2009cAsym_tract-wholebrain_trace-eudx_tractogram.json
-                sub-01_space-MNI152NLin2009cAsym_tract-ArcuateFasciculus_hemi-L_trace-eudx_tractogram.trx
-                sub-01_space-MNI152NLin2009cAsym_tract-ArcuateFasciculus_hemi-L_trace-eudx_tractogram.json
+                sub-01_space-MNI152NLin2009cAsym_tract-wholebrain_prop-eudx_tractogram.trx
+                sub-01_space-MNI152NLin2009cAsym_tract-wholebrain_prop-eudx_tractogram.json
+                sub-01_space-MNI152NLin2009cAsym_tract-ArcuateFasciculus_hemi-L_prop-eudx_tractogram.trx
+                sub-01_space-MNI152NLin2009cAsym_tract-ArcuateFasciculus_hemi-L_prop-eudx_tractogram.json
 ```
 
 The JSON sidecar accompanying the tractogram contains the following metadata
@@ -66,7 +66,7 @@ The label `wholebrain` is RECOMMENDED for whole-brain tractograms.
 
 ## Tracking methods
 
-The label of the `trace` entity is not restricted to a controlled vocabulary.
+The label of the `prop` entity is not restricted to a controlled vocabulary.
 It SHOULD be a short, recognizable name for the tractography algorithm,
 for example `eudx`, `fact`, `ifod2`, `sdstream`, `tensordet`, `tensorprob`, `pft` or `ptt`.
 The full description of the method is provided through the `Name`, `Description` and `URL`
