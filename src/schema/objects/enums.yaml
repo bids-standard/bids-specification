@@ -79,7 +79,7 @@ _iEEGCoordSys:
     - $ref: objects.enums.ACPC.value
     - $ref: objects.enums.ScanRAS.value
     - $ref: objects.enums.Other.value
-_TrackMethod:
+_PropagationMethod:
   type: string
   enum:
     - $ref: objects.enums.act.value
