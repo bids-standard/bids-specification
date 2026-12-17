@@ -66,8 +66,20 @@ The label `wholebrain` is RECOMMENDED for whole-brain tractograms.
 
 ## Tracking methods
 
-The label of the `prop` entity is not restricted to a controlled vocabulary.
-It SHOULD be a short, recognizable name for the tractography algorithm,
-for example `eudx`, `fact`, `ifod2`, `sdstream`, `tensordet`, `tensorprob`, `pft` or `ptt`.
+The `prop` entity uses a controlled vocabulary of tracking method abbreviations,
+so that the same method is always given the same label:
+
+| Label      | Tracking method                                                |
+| ---------- | -------------------------------------------------------------- |
+| `act`      | Anatomically-constrained tractography (ACT)                    |
+| `eudx`     | Euler Delta Crossings                                          |
+| `fact`     | Fiber assignment by continuous tracking (FACT)                 |
+| `ifod`     | Integration over Fiber Orientation Distributions (iFOD)        |
+| `sdstream` | Streamlines tractography based on Spherical Deconvolution      |
+| `tensor`   | Tensor-based tractography (deterministic or probabilistic)     |
+| `pft`      | Particle Filtering Tractography (PFT)                          |
+| `ptt`      | Parallel Transport Tractography (PTT)                          |
+| `set`      | Surface-enhanced Tractography (SET)                            |
+
 The full description of the method is provided through the `Name`, `Description` and `URL`
 fields of the sidecar and the `GeneratedBy` field of `dataset_description.json`.
