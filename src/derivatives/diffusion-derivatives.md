@@ -230,7 +230,7 @@ at the filesystem level.
 #### Model vs. parameter metadata
 
 For a NIfTI image that encodes some parameter of some model,
-there are are range of metadata fields that may be relevant.
+there are a range of metadata fields that may be relevant.
 These can be broadly separated into two categories:
 
 1.  Metadata that apply to *the model as a whole*
