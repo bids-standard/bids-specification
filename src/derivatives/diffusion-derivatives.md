@@ -10,8 +10,8 @@ the [TRX file format](https://tee-ar-ex.github.io):
     sub-<label>/
         [ses-<label>/]
             <modality>/
-                <source-entities>[space-<space>]_[tract-<tract name>]_[prop-<tracking method>]_tractogram.trx
-                <source-entities>[space-<space>]_[tract-<tract name>]_[prop-<tracking method>]_tractogram.json
+                <source-entities>[_hemi-<label>][_space-<space>][_tract-<tract name>][_prop-<tracking method>]_tractogram.trx
+                <source-entities>[_hemi-<label>][_space-<space>][_tract-<tract name>][_prop-<tracking method>]_tractogram.json
 ```
 
 Where `tract` is the anatomical/structural entity that is being imaged
@@ -27,12 +27,12 @@ For example:
 
 ```Text
     pyAFQ/
-        sub–01/
+        sub-01/
             dwi/
                 sub-01_space-MNI152NLin2009cAsym_tract-wholebrain_prop-eudx_tractogram.trx
                 sub-01_space-MNI152NLin2009cAsym_tract-wholebrain_prop-eudx_tractogram.json
-                sub-01_space-MNI152NLin2009cAsym_tract-ArcuateFasciculus_hemi-L_prop-eudx_tractogram.trx
-                sub-01_space-MNI152NLin2009cAsym_tract-ArcuateFasciculus_hemi-L_prop-eudx_tractogram.json
+                sub-01_hemi-L_space-MNI152NLin2009cAsym_tract-ArcuateFasciculus_prop-eudx_tractogram.trx
+                sub-01_hemi-L_space-MNI152NLin2009cAsym_tract-ArcuateFasciculus_prop-eudx_tractogram.json
 ```
 
 The JSON sidecar accompanying the tractogram contains the following metadata
