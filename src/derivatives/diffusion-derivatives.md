@@ -546,7 +546,7 @@ Contents of JSON file "`sub-01_model-csd_param-wm_dwimap.json`":
     "OrientationEncoding": {
         "EncodingAxis": 3,
         "Reference": "xyz",
-        "SphericalHarmonicBasis": "MRtrix3",
+        "SphericalHarmonicBasis": "mrtrix3",
         "SphericalHarmonicDegree": 8,
         "Type": "sh"
     },
@@ -576,7 +576,7 @@ Contents of JSON file "`sub-01_model-csd_param-gm_dwimap.json`":
     "OrientationEncoding": {
         "EncodingAxis": 3,
         "Reference": "xyz",
-        "SphericalHarmonicBasis": "MRtrix3",
+        "SphericalHarmonicBasis": "mrtrix3",
         "SphericalHarmonicDegree": 0,
         "Type": "sh"
     },
@@ -605,7 +605,7 @@ Contents of JSON file "`sub-01_model-csd_param-csf_dwimap.json`":
     "OrientationEncoding": {
         "EncodingAxis": 3,
         "Reference": "xyz",
-        "SphericalHarmonicBasis": "MRtrix3",
+        "SphericalHarmonicBasis": "mrtrix3",
         "SphericalHarmonicDegree": 0,
         "Type": "sh"
     },
