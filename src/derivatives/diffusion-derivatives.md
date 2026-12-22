@@ -31,7 +31,6 @@ and a guide for using macros can be found at
     suffixes=["dwimap", "dwi"]
 ) }}
 
-
 ## Diffusion models
 
 Diffusion MRI can be modeled using various paradigms
@@ -269,7 +268,6 @@ Some fields are relevant only to specific [orientation encoding types](#orientat
 -   Where a field is *not* relevant for the corresponding image,
     that metadata field MUST NOT be specified.
 
-
 {{ MACROS___make_metadata_table(
     {
         "BootstrapAxis": ("OPTIONAL", "Applicable to any orientation encoding type."),
@@ -341,7 +339,6 @@ A guide for using macros can be found at
     "derivatives.diffusion.OrientationEncodingTypeNotScalar",
 ]) }}
 
-
 Field `"OrientationEncoding"["Reference"]` MUST contain one of the following values:
 
 | **Key name** | **LongName** | **Description**                                                                                                                                                                                                                                                               |
@@ -353,7 +350,6 @@ Field `"OrientationEncoding"["Reference"]` MUST contain one of the following val
 Dictionary `"ResponseFunction"` has the following reserved keywords:
 
 {{ MACROS___make_subobject_table("metadata.ResponseFunction") }}
-
 
 ### Demonstrative examples
 
