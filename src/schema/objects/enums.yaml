@@ -1534,8 +1534,7 @@ prob:
   display_name: Probabilistic tractography
   description: |
     Probabilistic tractography: at each step, the direction is sampled from
-    a fiber orientation distribution (for example, DIPY's probabilistic
-    direction getter, used by pyAFQ).
+    a fiber orientation distribution.
 ptt:
   value: ptt
   display_name: Parallel Transport Tractography
