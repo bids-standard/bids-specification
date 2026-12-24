@@ -1871,13 +1871,11 @@
         "orcid": "0000-0001-6810-4461"
     },
     "jwodder": {
-        "affiliation": "SDU",
         "blog": "https://github.com/jwodder",
         "contributions": [
             "code"
         ],
-        "name": "John T. Wodder",
-        "orcid": "0000-0001-7106-2661"
+        "name": "John T. Wodder"
     },
     "jokedurnez": {
         "affiliation": "Stanford University",
