@@ -89,6 +89,7 @@ _PropagationMethod:
     - $ref: objects.enums.sdstream.value
     - $ref: objects.enums.tensor.value
     - $ref: objects.enums.pft.value
+    - $ref: objects.enums.prob.value
     - $ref: objects.enums.ptt.value
     - $ref: objects.enums.set.value
 left_hemisphere:
@@ -1528,6 +1529,12 @@ pft:
   display_name: Particle Filtering Tractography
   description: |
     Particle Filtering Tractography (PFT).
+prob:
+  value: prob
+  display_name: Probabilistic tractography
+  description: |
+    Probabilistic tractography: at each step, the direction is sampled from
+    a fiber orientation distribution.
 ptt:
   value: ptt
   display_name: Parallel Transport Tractography

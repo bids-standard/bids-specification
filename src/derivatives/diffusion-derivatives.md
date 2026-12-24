@@ -78,6 +78,7 @@ so that the same method is always given the same label:
 | `sdstream` | Streamlines tractography based on Spherical Deconvolution      |
 | `tensor`   | Tensor-based tractography (deterministic or probabilistic)     |
 | `pft`      | Particle Filtering Tractography (PFT)                          |
+| `prob`     | Probabilistic tractography (direction sampled from a FOD)      |
 | `ptt`      | Parallel Transport Tractography (PTT)                          |
 | `set`      | Surface-enhanced Tractography (SET)                            |
 
