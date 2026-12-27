@@ -74,9 +74,9 @@ The definitions of the fields specified in these tables may be found in
 A guide for using macros can be found at
  https://github.com/bids-standard/bids-specification/blob/master/macros_doc.md
 -->
-{{ MACROS___make_sidecar_table(["mri.MRISpatialEncoding", "mri.PhaseEncodingDirectionRec"]) }}
+{{ MACROS___make_sidecar_table(["mri.MRISpatialEncoding", "mri.PhaseEncodingDirectionRec", "mri.MRIMatrixDimensions"]) }}
 
-<sup>2</sup>Conveniently, for Siemens data, this value is easily obtained as
+<sup>1</sup>Conveniently, for Siemens data, this value is easily obtained as
 `1 / (BWPPPE * ReconMatrixPE)`, where `BWPPPE` is the
 "BandwidthPerPixelPhaseEncode" in DICOM Tag (0019,1028) (a private, Siemens-specific DICOM tag)
 and `ReconMatrixPE` is the size of the actual reconstructed data in the phase direction (which is
@@ -84,8 +84,42 @@ NOT reflected in a single DICOM Tag for all possible aforementioned scan
 manipulations). See [Acquiring and using field maps - LCNI](https://web.archive.org/web/20240709020334/https://lcni.uoregon.edu/wiki/acquiring-and-using-field-maps/)
 and [TotalReadoutTime - dcm\_qa](https://github.com/neurolabusc/dcm_qa/tree/master/In/TotalReadoutTime).
 
-<sup>3</sup>We use the time between the center of the first "effective" echo
+<sup>2</sup>We use the time between the center of the first "effective" echo
 and the center of the last "effective" echo, sometimes called the "FSL definition".
+
+<span id="matrix-dimensions"><sup>3</sup></span>For Cartesian MRI acquisitions,
+`AcquisitionMatrixFE` and `AcquisitionMatrixPE`
+specify the nominal acquisition grid size along the frequency-encoding (FE) and
+phase-encoding (PE) axes, respectively.
+They are independent of reconstruction interpolation, readout oversampling,
+partial Fourier, and parallel imaging reductions.
+`ReconMatrixFE` and `ReconMatrixPE` specify the reconstructed image size along
+those axes.
+The acquisition and reconstruction matrix values are distinct and do not imply
+that nominal voxel resolution equals effective resolution.
+
+FE and PE identify encoding axes, not fixed NIfTI dimensions.
+When `PhaseEncodingDirection` is known to describe the in-plane PE axis, it can
+be used to map that axis to a NIfTI dimension.
+Knowing phase-encoding polarity is not required to report a matrix count.
+Lossless axis permutations preserve these counts.
+Do not infer acquisition matrix values from NIfTI dimensions or assume a universal
+mapping from DICOM encoding-step tags.
+Omit a value if it is unknown or if the correspondence with its encoding axis
+cannot be established, including after a multiplanar reformat (MPR) or resampling
+operation.
+
+For example, an acquisition matrix of 128 points FE by 116 points PE that is
+reconstructed to 256 points along each axis can be represented as follows.
+
+```JSON
+{
+  "AcquisitionMatrixFE": 128,
+  "AcquisitionMatrixPE": 116,
+  "ReconMatrixFE": 256,
+  "ReconMatrixPE": 256
+}
+```
 
 ### Timing Parameters
 

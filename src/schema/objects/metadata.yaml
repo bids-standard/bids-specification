@@ -45,6 +45,30 @@ AcquisitionDuration:
   type: number
   exclusiveMinimum: 0
   unit: s
+AcquisitionMatrixFE:
+  name: AcquisitionMatrixFE
+  display_name: Acquisition Matrix FE
+  description: |
+    Number of points in the nominal acquisition matrix along the frequency-encoding (FE)
+    direction for Cartesian MRI data.
+    This is a nominal grid size, not the number of samples collected, and is independent
+    of reconstruction interpolation, readout oversampling, partial Fourier, and parallel
+    imaging reductions.
+    Do not infer this value from NIfTI dimensions.
+  type: integer
+  minimum: 1
+AcquisitionMatrixPE:
+  name: AcquisitionMatrixPE
+  display_name: Acquisition Matrix PE
+  description: |
+    Number of points in the nominal acquisition matrix along the in-plane phase-encoding
+    (PE) direction for Cartesian MRI data.
+    This is a nominal grid size, not the number of samples collected, and is independent
+    of reconstruction interpolation, readout oversampling, partial Fourier, and parallel
+    imaging reductions.
+    Do not infer this value from NIfTI dimensions.
+  type: integer
+  minimum: 1
 AcquisitionMode:
   name: AcquisitionMode
   display_name: Acquisition Mode
@@ -3343,6 +3367,26 @@ ReconMethodImplementationVersion:
   description: |
     Identification for the software used, such as name and version.
   type: string
+ReconMatrixFE:
+  name: ReconMatrixFE
+  display_name: Reconstruction Matrix FE
+  description: |
+    Number of points in the reconstructed image along the frequency-encoding (FE)
+    direction for Cartesian MRI data.
+    Includes reconstruction interpolation.
+    Omit this value if correspondence with the encoding axis cannot be established.
+  type: integer
+  minimum: 1
+ReconMatrixPE:
+  name: ReconMatrixPE
+  display_name: Reconstruction Matrix PE
+  description: |
+    Number of points in the reconstructed image along the in-plane phase-encoding (PE)
+    direction for Cartesian MRI data.
+    Includes reconstruction interpolation.
+    Omit this value if correspondence with the encoding axis cannot be established.
+  type: integer
+  minimum: 1
 ReconMethodName:
   name: ReconMethodName
   display_name: Recon Method Name

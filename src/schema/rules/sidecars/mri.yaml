@@ -205,7 +205,7 @@ MRISpatialEncoding:
     EffectiveEchoSpacing:
       level: optional
       level_addendum: recommended if corresponding fieldmap data present
-      description_addendum: <sup>2</sup>
+      description_addendum: <sup>1</sup>
     MixingTime:
       level: optional
       level_addendum: required for some qMRI sequences
@@ -249,12 +249,30 @@ PhaseEncodingDirectionRec:
         (which can be later used for field inhomogeneity correction).
     TotalReadoutTime:
       level: recommended
-      description_addendum: <sup>3</sup>
+      description_addendum: <sup>2</sup>
       level_addendum: |
         required if corresponding 'field/distortion' maps
         acquired with opposing phase encoding directions are present
         (see [Case 4: Multiple phase encoded
         directions](#case-4-multiple-phase-encoded-directions-pepolar))
+
+MRIMatrixDimensions:
+  selectors:
+    - modality == "mri"
+    - match(extension, "^\.nii(\.gz)?$")
+  fields:
+    AcquisitionMatrixFE:
+      level: optional
+      description_addendum: <sup><a href="#matrix-dimensions">3</a></sup>
+    AcquisitionMatrixPE:
+      level: optional
+      description_addendum: <sup><a href="#matrix-dimensions">3</a></sup>
+    ReconMatrixFE:
+      level: optional
+      description_addendum: <sup><a href="#matrix-dimensions">3</a></sup>
+    ReconMatrixPE:
+      level: optional
+      description_addendum: <sup><a href="#matrix-dimensions">3</a></sup>
 
 MRITimingParameters:
   selectors:
