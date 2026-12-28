@@ -4710,3 +4710,12 @@ iEEGReference:
     this field should have a general description and the channel specific
     reference should be defined in the `channels.tsv` file.
   type: string
+TractDefinition:
+  name: TractDefinition
+  display_name: Tract Definition
+  description: |
+    The atlas, template or segmentation method that defines the anatomical structure
+    named by the `tract` entity label, given as a name, URL, DOI or BIDS URI
+    (for example, `"HCP-1065 Young Adult Fiber Templates"`
+    or `"https://brain.labsolver.org/hcp_template.html"`).
+  type: string

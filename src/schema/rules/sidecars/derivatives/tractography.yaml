@@ -1,0 +1,23 @@
+---
+# Diffusion-based tractography (BEP046).
+# Description is already RECOMMENDED for every derivative file
+# (CommonDerivativeFields in common_derivatives.yaml).
+TractogramFields:
+  selectors:
+    - dataset.dataset_description.DatasetType == "derivative"
+    - suffix == "tractogram"
+  fields:
+    Name: optional
+    URL: optional
+
+TractogramTractEntity:
+  selectors:
+    - dataset.dataset_description.DatasetType == "derivative"
+    - suffix == "tractogram"
+    - '"tract" in entities'
+  fields:
+    TractDefinition:
+      level: recommended
+      level_addendum: >-
+        if the `tract` entity is present
+        and its label refers to a specific anatomical structure

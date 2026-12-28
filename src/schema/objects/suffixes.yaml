@@ -892,6 +892,11 @@ uCT:
   display_name: Micro-CT
   description: |
     Micro-CT imaging data
+tractogram:
+  value: tractogram
+  display_name: Tractogram
+  description: |
+    Tractography streamlines data stored in TRX format.
 unloc:
   value: unloc
   display_name: Unlocalized spectroscopy

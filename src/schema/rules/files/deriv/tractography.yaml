@@ -1,0 +1,19 @@
+---
+# Diffusion-based tractography (BEP046).
+# Streamlines are stored in the TRX format, with a JSON sidecar.
+dwi_tractogram:
+  $ref: meta.templates.deriv.spatial
+  datatypes:
+    - dwi
+  suffixes:
+    - tractogram
+  extensions:
+    - .trx
+    - .json
+  entities:
+    $ref:
+      - meta.templates.deriv.spatial.entities
+      - rules.files.raw.dwi.dwi.entities
+    hemisphere: optional
+    tract: optional
+    propagation: optional
