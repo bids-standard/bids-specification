@@ -719,15 +719,13 @@ mask:
   display_name: Binary Mask
   description: |
     A binary mask that functions as a discrete "label" for a single structure.
-
-    This suffix may only be used in derivative datasets.
+    In raw data, a mask must include the `mod` entity naming the acquisition it applies to.
 meg:
   value: meg
   display_name: Magnetoencephalography
   description: |
     Unprocessed MEG data stored in the native file format of the MEG instrument
     with which the data was collected.
-
 motion:
   value: motion
   display_name: Motion
@@ -882,6 +880,17 @@ svs:
   display_name: Single-voxel spectroscopy
   description: |
     MRS acquisitions where the detected MR signal is spatially localized to a single volume.
+swi:
+  value: swi
+  display_name: Susceptibility weighted image
+  description: |
+    In arbitrary units (arbitrary).
+    Susceptibility weighted imaging (SWI) is a contrast mechanism
+    that combines magnitude and phase information from gradient-echo
+    sequences to enhance the visibility of substances with magnetic
+    susceptibility different from surrounding tissues
+    ([Haacke et al., 2004](https://doi.org/10.1002/mrm.20198)).
+  unit: arbitrary
 trace:
   value: trace
   display_name: Trace-weighted diffusion image
