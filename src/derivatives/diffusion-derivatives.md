@@ -69,18 +69,18 @@ The label `wholebrain` is RECOMMENDED for whole-brain tractograms.
 The `prop` entity uses a controlled vocabulary of tracking method abbreviations,
 so that the same method is always given the same label:
 
-| Label      | Tracking method                                                |
-| ---------- | -------------------------------------------------------------- |
-| `act`      | Anatomically-constrained tractography (ACT)                    |
-| `eudx`     | Euler Delta Crossings                                          |
-| `fact`     | Fiber assignment by continuous tracking (FACT)                 |
-| `ifod`     | Integration over Fiber Orientation Distributions (iFOD)        |
-| `sdstream` | Streamlines tractography based on Spherical Deconvolution      |
-| `tensor`   | Tensor-based tractography (deterministic or probabilistic)     |
-| `pft`      | Particle Filtering Tractography (PFT)                          |
-| `prob`     | Probabilistic tractography (direction sampled from a FOD)      |
-| `ptt`      | Parallel Transport Tractography (PTT)                          |
-| `set`      | Surface-enhanced Tractography (SET)                            |
+| Label      | Tracking method                                            | Reference                                                                                                   |
+| ---------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `act`      | Anatomically-constrained tractography (ACT)                | [Smith et al., 2012](https://doi.org/10.1016/j.neuroimage.2012.06.005)                                      |
+| `eudx`     | Euler Delta Crossings                                      | [Garyfallidis et al., 2014](https://doi.org/10.3389/fninf.2014.00008)                                       |
+| `fact`     | Fiber assignment by continuous tracking (FACT)             | [Mori et al., 1999](https://doi.org/10.1002/1531-8249(199902)45:2%3C265::AID-ANA21%3E3.0.CO;2-3)            |
+| `ifod`     | Integration over Fiber Orientation Distributions (iFOD)    | [Tournier et al., 2012](https://doi.org/10.1002/ima.22005); Tournier et al., Proc. ISMRM 2010, 1670 (iFOD2) |
+| `sdstream` | Streamlines tractography based on Spherical Deconvolution  | [Tournier et al., 2012](https://doi.org/10.1002/ima.22005)                                                  |
+| `tensor`   | Tensor-based tractography (deterministic or probabilistic) | [Basser et al., 2000](https://doi.org/10.1002/1522-2594(200010)44:4%3C625::AID-MRM17%3E3.0.CO;2-O)          |
+| `pft`      | Particle Filtering Tractography (PFT)                      | [Girard et al., 2014](https://doi.org/10.1016/j.neuroimage.2014.04.074)                                     |
+| `prob`     | Probabilistic tractography (direction sampled from a FOD)  | [Descoteaux et al., 2009](https://doi.org/10.1109/TMI.2008.2004424)                                         |
+| `ptt`      | Parallel Transport Tractography (PTT)                      | [Aydogan and Shi, 2021](https://doi.org/10.1109/TMI.2020.3034038)                                           |
+| `set`      | Surface-enhanced Tractography (SET)                        | [St-Onge et al., 2018](https://doi.org/10.1016/j.neuroimage.2017.12.036)                                    |
 
 The full description of the method is provided through the `Name`, `Description` and `URL`
 fields of the sidecar and the `GeneratedBy` field of `dataset_description.json`.
