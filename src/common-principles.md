@@ -567,6 +567,8 @@ Numerical values MUST employ the dot (`.`) as decimal separator and MAY be speci
 in scientific notation, using `e` or `E` to separate the significand from the
 exponent.
 TSV files MUST be in UTF-8 encoding.
+TSV files SHOULD NOT begin with a byte-order mark (BOM; `U+FEFF`, UTF-8 bytes `EF BB BF`),
+as some tools do not handle a leading BOM consistently.
 
 Example:
 
@@ -710,7 +712,10 @@ The above example, if stored as a TSVGZ file would have the following decompress
 ### Key-value files (dictionaries)
 
 JavaScript Object Notation (JSON) files MUST be used for storing key-value
-pairs. JSON files MUST be in UTF-8 encoding. Extensive documentation of the
+pairs.
+JSON files MUST be in UTF-8 encoding and MUST NOT begin with a byte-order mark
+(BOM; `U+FEFF`, UTF-8 bytes `EF BB BF`), in accordance with RFC 8259 (STD 90).
+Extensive documentation of the
 format can be found at [https://www.json.org/](https://www.json.org/),
 and at [https://tools.ietf.org/html/std90](https://tools.ietf.org/html/std90).
 Several editors have built-in support for JSON syntax highlighting that aids
