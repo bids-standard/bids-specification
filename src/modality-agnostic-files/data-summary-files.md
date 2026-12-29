@@ -53,6 +53,9 @@ to date of birth.
 
 ```JSON
 {
+    "participant_id": {
+        "Description": "participant identifier"
+    },
     "age": {
         "Description": "age of the participant",
         "Units": "year"
@@ -80,6 +83,14 @@ to date of birth.
     }
 }
 ```
+
+For multi-session datasets, the `age` column indicates the age of the participant
+at the time of the first session.
+In order to record age per-session, use the [sessions file](#sessions-file), or else include a
+`phenotype/tool-demographics_phenotype.tsv` file with an `age` column.
+See [Phenotypic and assessment data](phenotypic-and-assessment-data.md)
+for details on aggregating per-session measurements for multiple participants
+into a single file.
 
 ## Samples file
 
@@ -201,19 +212,24 @@ meg/sub-control01_task-rest_split-02_meg.nii.gz	1877-06-15T12:15:27
 
 Template:
 
-```Text
-sub-<label>/
-    sub-<label>_sessions.tsv
-```
+<!--
+This block generates a filename templates.
+The inputs for this macro can be found in the directory
+  src/schema/rules/files/raw
+and a guide for using macros can be found at
+ https://github.com/bids-standard/bids-specification/blob/master/macros_doc.md
+-->
+{{ MACROS___make_filename_template("raw", suffixes=["sessions"]) }}
 
 Optional: Yes
 
 In case of multiple sessions there is an option of adding additional
-`sessions.tsv` files describing variables changing between sessions.
-In such case one file per participant SHOULD be added.
-These files MUST include a `session_id` column and describe each session by one and only one row.
-Column names in `sessions.tsv` files MUST be different from group level participant key column names in the
-[`participants.tsv` file](./data-summary-files.md#participants-file).
+sessions files describing variables changing between sessions.
+In such case one sessions file per participant SHOULD be added.
+These files MUST include a `session_id` column
+and describe each session by one and only one row.
+Column names in sessions files MUST be different from
+[`participants.tsv` file](#participants-file) column names.
 
 <!-- This block generates a columns table.
 The definitions of these fields can be found in
@@ -223,7 +239,7 @@ and a guide for using macros can be found at
 -->
 {{ MACROS___make_columns_table("modality_agnostic.Sessions") }}
 
-`_sessions.tsv` example:
+`sub-<label>/sub-<label>_sessions.tsv` single sessions TSV file example:
 
 ```tsv
 session_id	acq_time	systolic_blood_pressure
@@ -231,3 +247,29 @@ ses-predrug	2009-06-15T13:45:30	120
 ses-postdrug	2009-06-16T13:45:30	100
 ses-followup	2009-06-17T13:45:30	110
 ```
+
+`sub-<label>/sub-<label>_sessions.json` single sessions JSON file example:
+
+```JSON
+{
+    "session_id": {
+        "Description": "Session identifier",
+        "Levels": {
+            "ses-predrug": "session before drug administration",
+            "ses-postdrug": "session after drug administration",
+            "ses-followup": "follow-up session"
+        }
+    },
+    "acq_time": {
+        "Description": "Acquisition time of the session"
+    },
+    "systolic_blood_pressure": {
+        "Description": "Systolic blood pressure measured at the beginning of the session",
+        "Units": "mmHg"
+    }
+}
+```
+
+See [Phenotypic and assessment data](phenotypic-and-assessment-data.md)
+for details on aggregating per-session measurements for multiple participants
+into a single file.
