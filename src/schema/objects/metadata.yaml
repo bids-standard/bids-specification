@@ -2036,9 +2036,14 @@ InjectionStart:
     The value is negative when the injection precedes `"TimeZero"`,
     for example when `"TimeZero"` is the scan start of a static acquisition.
     A value of 0 asserts that the injection started at `"TimeZero"`;
-    it SHOULD NOT be used as a placeholder when the injection time is unknown.
-  type: number
-  unit: s
+    it SHOULD NOT be used as a placeholder.
+    If the injection time is unknown, the value can be set to `"n/a"`.
+  anyOf:
+    - type: number
+      unit: s
+    - type: string
+      enum:
+        - n/a
 InstitutionAddress:
   name: InstitutionAddress
   display_name: Institution Address
