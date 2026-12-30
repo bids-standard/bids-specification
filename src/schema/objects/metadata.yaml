@@ -2015,8 +2015,10 @@ InjectionEnd:
   display_name: Injection End
   description: |
     Time of end of injection with respect to `"TimeZero"`, in seconds.
-    Corresponds to [DICOM Tag (0018,1073)](https://www.dicomlookup.com/dicomtags/(0018,1073))
-    `Radiopharmaceutical Stop Time` converted to seconds relative to TimeZero.
+    Corresponds to [DICOM Tag (0018,1079)](https://www.dicomlookup.com/dicomtags/(0018,1079))
+    `Radiopharmaceutical Stop DateTime`
+    (or, if absent, the deprecated [DICOM Tag (0018,1073)](https://www.dicomlookup.com/dicomtags/(0018,1073))
+    `Radiopharmaceutical Stop Time`) converted to seconds relative to `"TimeZero"`.
   type: number
   unit: s
 InjectionStart:
@@ -2024,10 +2026,13 @@ InjectionStart:
   display_name: Injection Start
   description: |
     Time of start of injection with respect to `"TimeZero"`, in seconds.
-    This corresponds to [DICOM Tag (0018,1072)](https://www.dicomlookup.com/dicomtags/(0018,1072))
-    `Radiopharmaceutical Start Time`
-    (or [DICOM Tag (0018,1078)](https://www.dicomlookup.com/dicomtags/(0018,1078))
-    `Radiopharmaceutical Start DateTime`) converted to seconds relative to `"TimeZero"`.
+    This corresponds to [DICOM Tag (0018,1078)](https://www.dicomlookup.com/dicomtags/(0018,1078))
+    `Radiopharmaceutical Start DateTime`
+    (or, if absent, the deprecated [DICOM Tag (0018,1072)](https://www.dicomlookup.com/dicomtags/(0018,1072))
+    `Radiopharmaceutical Start Time`) converted to seconds relative to `"TimeZero"`.
+    In practice, these tags may hold the time at which the dose was measured
+    rather than the time of injection,
+    so the value should be checked against the injection record when one is available.
     The value is negative when the injection precedes `"TimeZero"`,
     for example when `"TimeZero"` is the scan start of a static acquisition.
     A value of 0 asserts that the injection started at `"TimeZero"`;
