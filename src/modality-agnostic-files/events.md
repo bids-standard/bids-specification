@@ -173,7 +173,8 @@ A guide for using macros can be found at
 Additional information about the stimuli can be added in the `events.tsv`
 and `events.json` files.
 
-This can be done by using a `/stimuli` directory or by reference to a stimuli database.
+Stimuli can be described using a `/stimuli` directory, a reference to a stimulus database,
+or the parameters used to generate them.
 
 ### Stimuli directory
 
@@ -238,6 +239,47 @@ in the accompanying JSON sidecar as follows:
 
 Note that all other columns SHOULD also be described but are omitted
 for the sake of brevity.
+
+### Stimuli generated during the experiment
+
+When software generates a stimulus during an experiment,
+there may be no stimulus file to reference in `stim_file`.
+In this example, the experiment presents two tones with the same fundamental frequency
+and different waveforms.
+The `events.tsv` file uses two additional columns to record the parameters.
+
+```tsv
+onset	duration	tone_frequency	waveform
+1.0	0.5	440	sin
+3.0	0.5	440	sq
+```
+
+The accompanying `events.json` sidecar gives the units of `tone_frequency`
+and defines the local codes `sin` and `sq`.
+Each `TermURL` identifies a waveform, as described in
+[Tabular files](../common-principles.md#tabular-files).
+
+```JSON
+{
+    "tone_frequency": {
+        "Description": "Fundamental frequency of the generated tone",
+        "Units": "Hz"
+    },
+    "waveform": {
+        "Description": "Waveform used to generate the tone",
+        "Levels": {
+            "sin": {
+                "Description": "Sine wave",
+                "TermURL": "https://w3id.org/sstim/vocab#shapeSine"
+            },
+            "sq": {
+                "Description": "Square wave with a 50% duty cycle",
+                "TermURL": "https://w3id.org/sstim/vocab#shapeSquare"
+            }
+        }
+    }
+}
+```
 
 ### Stimulus presentation details
 
